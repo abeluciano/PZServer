@@ -1,3 +1,6 @@
-data/
+data/*
+!data/Zomboid/
+data/Zomboid/*
+!data/Zomboid/Server/
 cache/
 .vscode/
