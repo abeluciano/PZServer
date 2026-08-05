@@ -11,3 +11,10 @@ services:
     volumes:
       - ./data:/data
       - ./cache:/cache
+
+  playit:
+    container_name: playit_agent
+    image: ghcr.io/playit-cloud/playit-agent:1.0
+    network_mode: host
+    environment:
+      - SECRET_KEY=d32a17517e46bd911b7304f1e2859b81f9a5dfcad798a86d9e1308d78406d863
