@@ -7,7 +7,7 @@ SandboxVars = {
     -- 4 = Normal
     -- 5 = Bajo
     -- 6 = Nada
-    Zombies = 3,
+    Zombies = 1,
     -- Cómo se distribuyen los zombis en el mapa. Por defecto=Enfoque urbano
     -- 1 = Enfoque urbano
     -- 2 = Uniforme
@@ -21,7 +21,7 @@ SandboxVars = {
     -- 4 = Ninguno
     ZombieRespawn = 4,
     -- Permitir que los zombis migren a celdas vacías.
-    ZombieMigrate = true,
+    ZombieMigrate = false,
     -- Por defecto=1 Hora, 30 Minutos
     -- 1 = 15 Minutos
     -- 2 = 30 Minutos
@@ -210,7 +210,7 @@ SandboxVars = {
     -- 3 = Normal
     -- 4 = Lluvioso
     -- 5 = Muy lluvioso
-    Rain = 3,
+    Rain = 4,
     -- Número de días hasta el 100% de crecimiento. Por defecto=Lento (200 días)
     -- 1 = Muy rápido (20 días)
     -- 2 = Rápido (50 días)
@@ -250,7 +250,7 @@ SandboxVars = {
     -- 3 = Normal
     -- 4 = Abundante
     -- 5 = Muy abundante
-    NatureAbundance = 3,
+    NatureAbundance = 4,
     -- Probabilidad de que el jugador active una alarma al entrar en una nueva casa. Por defecto=A veces
     -- 1 = Nunca
     -- 2 = Muy raro
@@ -321,7 +321,7 @@ SandboxVars = {
     -- 3 = Normal
     -- 4 = Bajo
     -- 5 = Muy bajo
-    PlantResilience = 3,
+    PlantResilience = 2,
     -- Controla la producción de las plantas cuando se cosechan. Por defecto=Normal
     -- 1 = Muy Pobre
     -- 2 = Pobre
@@ -353,7 +353,7 @@ SandboxVars = {
     -- 3 = A menudo
     SleepingEvent = 1,
     -- Cuánto combustible se consume por hora de juego. Mínimo=0.00 Máximo=100.00 Por defecto=0.10
-    GeneratorFuelConsumption = 0.1,
+    GeneratorFuelConsumption = 0.08,
     -- Aumenta o disminuye la probabilidad de aparición en el mapa de generadores eléctricos. Por defecto=Raro
     -- 1 = Ninguno (no recomendado)
     -- 2 = Extremadamente Raro
@@ -362,7 +362,7 @@ SandboxVars = {
     -- 5 = Normal
     -- 6 = Común
     -- 7 = Abundante
-    GeneratorSpawning = 4,
+    GeneratorSpawning = 5,
     -- Determina la frecuencia con la que un mapa puede tener anotaciones de un superviviente muerto. Por defecto=A veces
     -- 1 = Nunca
     -- 2 = Muy raro
@@ -370,7 +370,7 @@ SandboxVars = {
     -- 4 = A veces
     -- 5 = A menudo
     -- 6 = Muy frecuentemente
-    AnnotatedMapChance = 4,
+    AnnotatedMapChance = 6,
     -- Añade puntos gratis durante la creación del personaje. Mínimo=-100 Máximo=100 Por defecto=0
     CharacterFreePoints = 0,
     -- Proporciona a las construcciones creadas por los jugadores puntos de impacto adicionales para que sean más resistentes al daño de los zombis. Por defecto=Normal
@@ -453,7 +453,7 @@ SandboxVars = {
     -- 5 = A menudo
     -- 6 = Muy frecuentemente
     -- 7 = Siempre Intenta
-    SurvivorHouseChance = 3,
+    SurvivorHouseChance = 5,
     -- La probabilidad de que aparezcan historias en la carretera (por ejemplo, bloqueos policiales). Por defecto=Raro
     -- 1 = Nunca
     -- 2 = Muy raro
@@ -471,7 +471,7 @@ SandboxVars = {
     -- 5 = A menudo
     -- 6 = Muy frecuentemente
     -- 7 = Siempre Intenta
-    ZoneStoryChance = 3,
+    ZoneStoryChance = 5,
     -- Permite seleccionar cualquier prenda de ropa del juego al personalizar el personaje.
     AllClothesUnlocked = false,
     -- Si está desactivado, no habrá una advertencia que indique que el agua está contaminada.
@@ -484,7 +484,7 @@ SandboxVars = {
     -- 3 = Bajo
     -- 4 = Normal
     -- 5 = Alto
-    CarSpawnRate = 3,
+    CarSpawnRate = 4,
     -- Se usa para multiplicar o reducir el volumen general del motor. Mínimo=0.00 Máximo=100.00 Por defecto=1.00
     ZombieAttractionMultiplier = 1.0,
     -- Controla si los coches están cerrados, necesitan llaves para arrancar, etc.
@@ -496,13 +496,13 @@ SandboxVars = {
     -- 4 = Alto
     -- 5 = Muy alto
     -- 6 = Lleno
-    InitialGas = 2,
+    InitialGas = 3,
     -- Si está habilitado, las bombas de gasolina nunca se quedarán sin combustible.
     FuelStationGasInfinite = false,
     -- La cantidad mínima de gasolina que puede aparecer en las bombas de gasolina. Marca la casilla "Avanzado" para usar una cantidad personalizada. Mínimo=0.00 Máximo=1.00 Por defecto=0.00
-    FuelStationGasMin = 0.0,
+    FuelStationGasMin = 0.7,
     -- La cantidad máxima de gasolina que puede aparecer en las bombas de gasolina. Marca la casilla "Avanzado" para usar una cantidad personalizada. Mínimo=0.00 Máximo=1.00 Por defecto=0.80
-    FuelStationGasMax = 0.8,
+    FuelStationGasMax = 1.0,
     -- La probabilidad, como porcentaje, de que las bombas de gasolina estén vacías al inicio. Mínimo=0 Máximo=100 Por defecto=20
     FuelStationGasEmptyChance = 20,
     -- Probabilidad de que los autos estén cerrados con llave. Por defecto=A veces
@@ -512,7 +512,7 @@ SandboxVars = {
     -- 4 = A veces
     -- 5 = A menudo
     -- 6 = Muy frecuentemente
-    LockedCar = 4,
+    LockedCar = 3,
     -- Cuánta gasolina tienen los vehículos en el mapa. Mínimo=0.00 Máximo=100.00 Por defecto=1.00
     CarGasConsumption = 1.0,
     -- Estado general de los vehículos encontrados en el mapa. Por defecto=Normal
@@ -535,7 +535,7 @@ SandboxVars = {
     -- 3 = Normal
     -- 4 = Alto
     -- 5 = Muy alto
-    DamageToPlayerFromHitByACar = 1,
+    DamageToPlayerFromHitByACar = 2,
     -- Activar o desactivar los bloqueos de tráfico que se producen en las principales carreteras del mapa.
     TrafficJam = true,
     -- Frecuencia con la que se descubren coches con alarma. Por defecto=Raro
@@ -660,7 +660,7 @@ SandboxVars = {
     -- 6 = Muy frecuentemente
     AnimalPathChance = 4,
     -- La frecuencia e intensidad, por ejemplo, de ratas en edificios infestados. Mínimo=0 Máximo=50 Por defecto=25
-    MaximumRatIndex = 25,
+    MaximumRatIndex = 20,
     -- Cuánto tiempo tarda en alcanzarse el índice máximo de plagas. Mínimo=0 Máximo=365 Por defecto=90
     DaysUntilMaximumRatIndex = 90,
     -- Si una pieza de medios no se ha visto o leído completamente, esta configuración determina si se muestra completa, como "???" o se oculta por completo. Por defecto=Completamente oculto
@@ -690,11 +690,11 @@ SandboxVars = {
     -- 3 = Normal
     -- 4 = Abundante
     -- 5 = Muy Abundante
-    FishAbundance = 2,
+    FishAbundance = 3,
     -- Cuando una habilidad alcanza este nivel o más, la televisión/VHS/otros medios no proporcionarán XP para esa habilidad. Mínimo=0 Máximo=10 Por defecto=3
-    LevelForMediaXPCutoff = 3,
+    LevelForMediaXPCutoff = 8,
     -- Cuando una habilidad alcanza este nivel o más, desmantelar muebles no proporciona XP para la habilidad relevante. No se aplica a Electricidad. Mínimo=0 Máximo=10 Por defecto=0
-    LevelForDismantleXPCutoff = 0,
+    LevelForDismantleXPCutoff = 8,
     -- Número de días antes de que se eliminen las salpicaduras de sangre viejas. La eliminación ocurre cuando se cargan fragmentos del mapa. Un valor de 0 significa que nunca desaparecerán. Mínimo=0 Máximo=365 Por defecto=0
     BloodSplatLifespanDays = 0,
     -- Número de días antes de que se pueda beneficiar de nuevo de leer elementos literarios previamente leídos. Mínimo=1 Máximo=365 Por defecto=45
@@ -706,9 +706,9 @@ SandboxVars = {
     -- 4 = 1 punto de penalización por cada rasgo negativo seleccionado después del primero
     NegativeTraitsPenalty = 1,
     -- Número de minutos en el juego que toma leer una página de un libro de habilidades. Mínimo=0.00 Máximo=60.00 Por defecto=2.00
-    MinutesPerPage = 2.0,
+    MinutesPerPage = 0.1,
     -- Cuando está habilitado, los cultivos y hierbas cultivados dentro de edificios morirán. No afecta a plantas de interior decorativas.
-    KillInsideCrops = true,
+    KillInsideCrops = false,
     -- Cuando está habilitado, el crecimiento de las plantas se ve afectado por las estaciones.
     PlantGrowingSeasons = true,
     -- <BHC> [!] Se recomienda que NO cambies esto. Cambiarlo puede provocar problemas de rendimiento. [!] <RGB:1,1,1>   Cuando está habilitado, se puede colocar tierra y realizar actividades agrícolas en niveles distintos al suelo.
@@ -718,7 +718,7 @@ SandboxVars = {
     -- La abundancia de cultivos cosechados. Mínimo=0.10 Máximo=10.00 Por defecto=1.00
     FarmingAmountNew = 1.0,
     -- La probabilidad de que cualquier edificio ya haya sido saqueado cuando se encuentre. Marca la casilla "Avanzado" para usar un número personalizado. Mínimo=0 Máximo=200 Por defecto=25
-    MaximumLooted = 25,
+    MaximumLooted = 10,
     -- Cuánto tiempo toma alcanzar la probabilidad máxima de edificios saqueados. Mínimo=0 Máximo=3650 Por defecto=90
     DaysUntilMaximumLooted = 90,
     -- La probabilidad de que cualquier edificio rural ya haya sido saqueado cuando se encuentre. Marca la casilla "Avanzado" para usar un número personalizado. Mínimo=0.00 Máximo=2.00 Por defecto=0.50
@@ -761,7 +761,7 @@ SandboxVars = {
     -- Mínimo=1 Máximo=100 Por defecto=20
     GeneratorTileRange = 20,
     -- Cuántos pisos hacia arriba y hacia abajo puede alimentar con electricidad un generador. Mínimo=1 Máximo=15 Por defecto=3
-    GeneratorVerticalPowerRange = 3,
+    GeneratorVerticalPowerRange = 7,
     -- Mínimo=-1 Máximo=100 Por defecto=-1
     BAM_Server_MinSuccessChance = -1,
     Basement = {
@@ -783,7 +783,7 @@ SandboxVars = {
         -- Si está habilitado, el mapa mundial estará completamente revelado al comenzar el juego.
         MapAllKnown = false,
         -- Si está habilitado, los mapas no se pueden leer a menos que haya una fuente de luz disponible.
-        MapNeedsLight = true,
+        MapNeedsLight = false,
     },
     ZombieLore = {
         -- Controla la velocidad de movimiento de los zombis. Por defecto=Aleatorio
@@ -845,7 +845,7 @@ SandboxVars = {
         -- 5 = A menudo
         -- 6 = Muy a menudo
         -- 7 = Siempre
-        CrawlUnderVehicle = 5,
+        CrawlUnderVehicle = 4,
         -- Controla durante cuánto tiempo los zombis recuerdan a los jugadores después de haberlos visto o escuchado. Por defecto=Normal
         -- 1 = Larga
         -- 2 = Normal
@@ -907,7 +907,7 @@ SandboxVars = {
         -- 4 = Los zombis pueden aparecer en cualquier lugar
         PlayerSpawnZombieRemoval = 1,
         -- Cuántos zombis se necesitan para dañar una valla alta. Mínimo=-1 Máximo=100 Por defecto=25
-        FenceThumpersRequired = 25,
+        FenceThumpersRequired = 60,
         -- Qué tan rápido dañan las vallas altas los zombis. Mínimo=0.01 Máximo=100.00 Por defecto=1.00
         FenceDamageMultiplier = 1.0,
     },
@@ -917,7 +917,7 @@ SandboxVars = {
         -- Un multiplicador para la población de zombis deseada al inicio de la partida. Insano= 3.0, Muy alta = 2.0, Alta = 1.5, Normal = 1.0, Baja = 0.5, Ninguna = 0.0. Mínimo=0.00 Máximo=4.00 Por defecto=1.00
         PopulationStartMultiplier = 1.5,
         -- Un multiplicador para la población de zombis deseada en el día pico. Insano= 3.0, Muy alta = 2.0, Alta = 1.5, Normal = 1.0, Baja = 0.5, Ninguna = 0.0. Mínimo=0.00 Máximo=4.00 Por defecto=1.50
-        PopulationPeakMultiplier = 1.5,
+        PopulationPeakMultiplier = 3.0,
         -- El día cuando la población llega a su punto máximo. Mínimo=1 Máximo=365 Por defecto=28
         PopulationPeakDay = 28,
         -- El número de horas que debe transcurrir antes de que los zombis pueden reaparecer en una celda. Si es cero, la reaparición se desactiva. Mínimo=0.00 Máximo=8760.00 Por defecto=0.00
@@ -927,13 +927,13 @@ SandboxVars = {
         -- La fracción de la población deseada de una celda que puede reaparecer cada Horas para reaparición. Mínimo=0.00 Máximo=1.00 Por defecto=0.00
         RespawnMultiplier = 0.0,
         -- El número de horas que deben pasar para que los zombis migren a partes vacía de la misma celda. Si es cero, la migración se desactiva. Mínimo=0.00 Máximo=8760.00 Por defecto=12.00
-        RedistributeHours = 12.0,
+        RedistributeHours = 0.0,
         -- La distancia a la que un zombi intentará caminar hacia el último sonido que escuchó. Mínimo=10 Máximo=1000 Por defecto=100
         FollowSoundDistance = 100,
         -- El tamaño de los grupos de zombis reales que se forman cuando están inactivos. Cero significa que no forman grupos. Los grupos no se forman en edificios ni bosques. Mínimo=0 Máximo=1000 Por defecto=20
-        RallyGroupSize = 20,
+        RallyGroupSize = 100,
         -- El porcentaje en que los grupos de zombis pueden variar en tamaño desde el valor predeterminado (tanto más grandes como más pequeños). Por ejemplo, con un 50% de varianza y un tamaño de grupo predeterminado de 20, los grupos variarán entre 10-30. Mínimo=0 Máximo=100 Por defecto=50
-        RallyGroupSizeVariance = 50,
+        RallyGroupSizeVariance = 60,
         -- Distancia real que recorren los zombis para formar grupos cuando están inactivos. Mínimo=5 Máximo=50 Por defecto=20
         RallyTravelDistance = 20,
         -- La distancia entre los grupos de zombies. Mínimo=5 Máximo=25 Por defecto=15
@@ -945,7 +945,7 @@ SandboxVars = {
     },
     MultiplierConfig = {
         -- La tasa a la que se suben de nivel todas las habilidades. Mínimo=0.00 Máximo=1000.00 Por defecto=1.00
-        Global = 1.5,
+        Global = 4.0,
         -- Cuando está habilitado, todas las habilidades usarán el multiplicador global.
         GlobalToggle = true,
         -- Tasa a la que se sube de nivel la habilidad de Estado Físico Mínimo=0.00 Máximo=1000.00 Por defecto=1.00
@@ -1099,7 +1099,7 @@ SandboxVars = {
         RequireHoseForTake = true,
         RequireFunnelForFill = false,
         -- Mínimo=1.00 Máximo=2.00 Por defecto=1.25
-        FunnelSpeedUpFillModifier = 1.25,
+        FunnelSpeedUpFillModifier = 2.0,
         AllowIndustrial = true,
         AllowFuel = true,
         AllowHazardous = true,
@@ -1129,7 +1129,7 @@ SandboxVars = {
     },
     HordeNightMain = {
         -- Mínimo=0 Máximo=365 Por defecto=10
-        FirstHordeNightDay = 10,
+        FirstHordeNightDay = 5,
         -- Mínimo=0 Máximo=23 Por defecto=23
         HordeNightHour = 23,
         -- Mínimo=1 Máximo=365 Por defecto=5
@@ -1137,11 +1137,11 @@ SandboxVars = {
         -- Mínimo=0.00 Máximo=1.00 Por defecto=0.00
         RandomHordeNightChance = 0.0,
         -- Mínimo=1 Máximo=7200 Por defecto=50
-        FirstHordeNightZombiesCount = 50,
+        FirstHordeNightZombiesCount = 100,
         -- Mínimo=0 Máximo=1000 Por defecto=25
-        HordeNightZombieIncrement = 25,
+        HordeNightZombieIncrement = 12,
         -- Mínimo=1 Máximo=7200 Por defecto=800
-        HordeNightZombieCountMax = 800,
+        HordeNightZombieCountMax = 400,
         -- Mínimo=0 Máximo=100 Por defecto=0
         HordeNightSprinterChance = 0,
         HordeNightClearSprinterFrenzy = true,
@@ -1151,13 +1151,13 @@ SandboxVars = {
         -- Mínimo=0 Máximo=140 Por defecto=60
         HordeNightMinimumSpawnDistance = 60,
         HordeNightAEBSForecasts = true,
-        HordeNightIndicator = false,
+        HordeNightIndicator = true,
         HordeNightRoundStartSound = true,
     },
     STA_PryOpen = {
         PryEnablePity = false,
         -- Mínimo=0.01 Máximo=1.00 Por defecto=0.25
-        PryChanceBase = 0.25,
+        PryChanceBase = 0.5,
         -- Mínimo=0.00 Máximo=1.00 Por defecto=0.03
         PryBonusSkillStrength = 0.03,
         -- Mínimo=0.00 Máximo=1.00 Por defecto=0.03
